@@ -63,8 +63,9 @@ def load_predictions(args: argparse.Namespace, sample_ids: List[str]) -> Dict[st
             out[sid] = f.read_text(encoding="utf-8").strip()
         return out
     raw = json.loads(Path(args.predictions_json).read_text(encoding="utf-8"))
-    if isinstance(raw, dict) and "samples" in raw and isinstance(raw["samples"], list):
-        return {row["id"]: (row.get("stdout") or row.get("output") or row.get("text") or "") for row in raw["samples"]}
+    for list_key in ("results", "samples"):
+        if isinstance(raw, dict) and isinstance(raw.get(list_key), list):
+            return {row["id"]: (row.get("stdout") or row.get("output") or row.get("text") or "") for row in raw[list_key]}
     if isinstance(raw, dict):
         return {k: str(v) for k, v in raw.items()}
     raise SystemExit("Unsupported JSON shape; expected {id: text} or {samples: [{id, stdout}]}")
