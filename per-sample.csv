@@ -1,0 +1,38 @@
+id,dataset,speech_kind,category,reference_words,speakmac_raw_wer_percent,wispr_raw_wer_percent,speakmac_final_wer_percent,wispr_final_wer_percent,wispr_outcome
+svarah-01-row-0,Svarah,real_human_indian_english,,14,0.0,0.0,0.0,0.0,formatted
+svarah-02-row-76,Svarah,real_human_indian_english,,11,0.0,0.0,0.0,0.0,formatted
+svarah-03-row-148,Svarah,real_human_indian_english,,8,25.0,0.0,0.0,0.0,formatted
+svarah-04-row-225,Svarah,real_human_indian_english,,13,0.0,0.0,0.0,0.0,formatted
+svarah-05-row-298,Svarah,real_human_indian_english,,12,58.3,25.0,16.7,25.0,formatted
+svarah-06-row-374,Svarah,real_human_indian_english,,18,5.6,5.6,5.6,5.6,formatted
+svarah-07-row-445,Svarah,real_human_indian_english,,17,35.3,41.2,35.3,41.2,formatted
+svarah-08-row-521,Svarah,real_human_indian_english,,7,0.0,0.0,0.0,0.0,formatted
+svarah-09-row-592,Svarah,real_human_indian_english,,7,14.3,100.0,14.3,100.0,no_output
+svarah-10-row-666,Svarah,real_human_indian_english,,10,0.0,0.0,0.0,0.0,formatted
+svarah-11-row-742,Svarah,real_human_indian_english,,10,10.0,0.0,0.0,0.0,formatted
+svarah-12-row-815,Svarah,real_human_indian_english,,18,16.7,11.1,11.1,11.1,formatted
+svarah-13-row-888,Svarah,real_human_indian_english,,14,0.0,0.0,0.0,0.0,formatted
+svarah-14-row-962,Svarah,real_human_indian_english,,10,0.0,0.0,0.0,0.0,formatted
+svarah-15-row-1040,Svarah,real_human_indian_english,,15,0.0,0.0,0.0,0.0,formatted
+svarah-16-row-1110,Svarah,real_human_indian_english,,9,11.1,0.0,11.1,0.0,formatted
+svarah-17-row-1185,Svarah,real_human_indian_english,,20,15.0,0.0,15.0,0.0,formatted
+svarah-18-row-1271,Svarah,real_human_indian_english,,11,0.0,9.1,18.2,9.1,formatted
+libri-01-6930-75918-0000,LibriSpeech,real_human_read_english,,8,0.0,0.0,0.0,0.0,formatted
+libri-02-7729-102255-0039,LibriSpeech,real_human_read_english,,18,0.0,0.0,0.0,0.0,formatted
+libri-03-8463-294828-0023,LibriSpeech,real_human_read_english,,13,7.7,7.7,7.7,7.7,formatted
+libri-04-5142-33396-0002,LibriSpeech,real_human_read_english,,12,0.0,0.0,0.0,0.0,formatted
+libri-05-4446-2275-0005,LibriSpeech,real_human_read_english,,19,0.0,0.0,0.0,0.0,formatted
+libri-06-4507-16021-0033,LibriSpeech,real_human_read_english,,15,0.0,0.0,0.0,0.0,formatted
+libri-07-1188-133604-0029,LibriSpeech,real_human_read_english,,9,0.0,0.0,0.0,0.0,formatted
+libri-08-4970-29093-0007,LibriSpeech,real_human_read_english,,18,0.0,0.0,16.7,0.0,formatted
+libri-09-237-134493-0012,LibriSpeech,real_human_read_english,,13,0.0,0.0,0.0,0.0,formatted
+stress-01-names-numbers,Controlled stress,synthetic_controlled,names_numbers,53,5.7,11.3,5.7,1.9,formatted
+stress-02-technical,Controlled stress,synthetic_controlled,technical,32,21.9,31.2,21.9,28.1,formatted
+stress-03-correction,Controlled stress,synthetic_controlled,correction,33,9.1,9.1,9.1,12.1,formatted
+stress-04-metrics,Controlled stress,synthetic_controlled,metrics,25,28.0,8.0,28.0,20.0,formatted
+stress-05-indian-names,Controlled stress,synthetic_controlled,indian_names,23,39.1,52.2,30.4,52.2,formatted
+stress-06-disfluent,Controlled stress,synthetic_controlled,disfluency,31,6.5,16.1,22.6,22.6,formatted
+stress-07-email-path,Controlled stress,synthetic_controlled,email_path,29,24.1,31.0,58.6,58.6,formatted
+stress-08-code-model,Controlled stress,synthetic_controlled,alphanumeric,34,41.2,58.8,55.9,58.8,formatted
+stress-09-list-time,Controlled stress,synthetic_controlled,list_time,21,14.3,14.3,14.3,52.4,formatted
+stress-10-budget-correction,Controlled stress,synthetic_controlled,correction_money,26,30.8,100.0,30.8,100.0,no_output

@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "benchmark": "Speakmac vs Wispr Flow 27-clip licensed real-speech benchmark corpus",
+  "corpus_version": "2026-07-28-real-speech-v1",
+  "application": {
+    "name": "Speakmac",
+    "version": "5.5.0",
+    "build": "61"
+  },
+  "configuration": {
+    "recognition": "Parakeet (FluidAudio shipping default)",
+    "cleanup": "on-device Clean Up Dictation (Gemma 4 E2B)",
+    "cli_flags": [
+      "--stdout",
+      "--clean",
+      "--no-history"
+    ]
+  },
+  "results": [
+    {
+      "id": "svarah-01-row-0",
+      "stdout": "Cultural events are also held in these gardens for people to come and enjoy."
+    },
+    {
+      "id": "svarah-02-row-76",
+      "stdout": "Right from the number of states that make up the country."
+    },
+    {
+      "id": "svarah-03-row-148",
+      "stdout": "The promotion of consumption patterns, characterised by over exploitation."
+    },
+    {
+      "id": "svarah-04-row-225",
+      "stdout": "My future aspiration regarding singing is that I want to compile and record"
+    },
+    {
+      "id": "svarah-05-row-298",
+      "stdout": "That can increase efficiency in housekeeping, e-marketing through e-commerce, and market-laid products."
+    },
+    {
+      "id": "svarah-06-row-374",
+      "stdout": "A freestyle wrestler may instantly win a match by holding both of an opponent's capula to the mat."
+    },
+    {
+      "id": "svarah-07-row-445",
+      "stdout": "Starting with Kukur Puja, Naraka Chaturtasi, Gai Tihar, Amsi, Guru Tihar, and it ends with Bhaitika."
+    },
+    {
+      "id": "svarah-08-row-521",
+      "stdout": "Although there are so many other sports,"
+    },
+    {
+      "id": "svarah-09-row-592",
+      "stdout": "Find all blood banks in district locknote."
+    },
+    {
+      "id": "svarah-10-row-666",
+      "stdout": "There is something like that. I don't know it properly."
+    },
+    {
+      "id": "svarah-11-row-742",
+      "stdout": "We have a composter at our garden in our house."
+    },
+    {
+      "id": "svarah-12-row-815",
+      "stdout": "Which is a tribal majority district, would be the health care access and the elderly care that they get."
+    },
+    {
+      "id": "svarah-13-row-888",
+      "stdout": "It is applicable only for crop loans taken during the year 2018 to 2019."
+    },
+    {
+      "id": "svarah-14-row-962",
+      "stdout": "This particular event goes like this. Shama is the narrator."
+    },
+    {
+      "id": "svarah-15-row-1040",
+      "stdout": "I would like to turn on the notifications for offers and rewards in Google Pay."
+    },
+    {
+      "id": "svarah-16-row-1110",
+      "stdout": "The problem that I faced was a lot of"
+    },
+    {
+      "id": "svarah-17-row-1185",
+      "stdout": "Was physically challenged or disordered in real life, but with the guts and a great contribution to the literature."
+    },
+    {
+      "id": "svarah-18-row-1271",
+      "stdout": "And I always used to focused and drive sincerely. Thank you."
+    },
+    {
+      "id": "libri-01-6930-75918-0000",
+      "stdout": "Concord returned to its place amidst the tents."
+    },
+    {
+      "id": "libri-02-7729-102255-0039",
+      "stdout": "The inmates being removed, at the appointed hour, a few cannon balls were fired through the stone walls."
+    },
+    {
+      "id": "libri-03-8463-294828-0023",
+      "stdout": "You see, my friend, it's an issue of the monster, the notorious Norwal."
+    },
+    {
+      "id": "libri-04-5142-33396-0002",
+      "stdout": "Two hundred warriors feasted in his hall and followed him to battle."
+    },
+    {
+      "id": "libri-05-4446-2275-0005",
+      "stdout": "I felt it in my bones when I woke this morning that something splendid was going to turn up."
+    },
+    {
+      "id": "libri-06-4507-16021-0033",
+      "stdout": "Do we really know the mountain well when we are not acquainted with the cavern?"
+    },
+    {
+      "id": "libri-07-1188-133604-0029",
+      "stdout": "Only there are two sorts of cloud and fire."
+    },
+    {
+      "id": "libri-08-4970-29093-0007",
+      "stdout": "It is such a noble ambition, but it is a pity it usually has such a shallow foundation."
+    },
+    {
+      "id": "libri-09-237-134493-0012",
+      "stdout": "I get wet to my knees when I go down to pick cherries."
+    }
+  ]
+}
